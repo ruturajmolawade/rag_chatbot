@@ -1,0 +1,10 @@
+# Versions pinned to a combination that works on macOS x86_64,
+# where the newest torch wheel is 2.2.2 (Apple stopped publishing
+# newer x86_64 torch builds). On Apple Silicon you can usually relax these.
+numpy<2
+torch==2.2.2
+transformers<4.45
+sentence-transformers>=2.7.0,<3.0
+chromadb>=0.4.22
+ollama>=0.1.7
+gradio>=4.0.0
